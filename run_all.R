@@ -2,7 +2,7 @@
 # Usage, from the repository root:  Rscript run_all.R
 # Stages, in order: download raw files (skipped when present), extract NHANES III variables, build the analytic
 # cohorts, analyses, figures, verification.
-# Requires R (survey, survival, mice, haven, digest) and Python 3 (pandas, numpy, matplotlib) on the path.
+# Requires R (survey, survival, haven, digest) and Python 3 (pandas, numpy, matplotlib) on the path.
 
 source("code/00_setup.R")
 step <- function(cmd, args) {
@@ -28,7 +28,7 @@ step("Rscript", "code/99_verify_outputs.R")
 
 ## Session record of the packages the analysis scripts load, without machine-specific library paths or
 ## time zone, followed by the Python and Python package versions used by the extraction and figure scripts.
-suppressPackageStartupMessages({library(survey); library(survival); library(mice); library(haven)})
+suppressPackageStartupMessages({library(survey); library(survival); library(splines); library(haven)})
 si <- c(capture.output(sessionInfo()), "",
         system2("python3", c("-c", shQuote("import sys,pandas,numpy,matplotlib; print('Python', sys.version.split()[0]); print('pandas', pandas.__version__, '; numpy', numpy.__version__, '; matplotlib', matplotlib.__version__)")), stdout = TRUE))
 writeLines(si[!grepl("^(BLAS|LAPACK):|^time zone|^tzcode", si)], "environment/sessionInfo.txt")

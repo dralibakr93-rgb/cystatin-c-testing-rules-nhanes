@@ -1,7 +1,7 @@
 # Shared setup: packages and paths. Sourced by run_all.R and the download and verification scripts.
 # Run every script from the repository root.
 
-required_packages <- c("survey", "survival", "mice", "haven", "digest")
+required_packages <- c("survey", "survival", "haven", "digest")
 missing_packages <- setdiff(required_packages, rownames(installed.packages()))
 if (length(missing_packages)) stop("Missing R packages: ", paste(missing_packages, collapse = ", "))
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))

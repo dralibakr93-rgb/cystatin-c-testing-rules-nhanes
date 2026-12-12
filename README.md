@@ -54,8 +54,9 @@ each file and the analytic sample is selected as a domain.
 
 ## Requirements
 
-R 4.3.3 with survey 4.2-1, survival 3.5-8, mice 3.16.0, haven 2.5.4 and digest; Python 3.13 with the packages
-in `environment/requirements-python.txt` (pandas 3.0.5, NumPy 2.5.3, matplotlib 3.11.2). The session record
+R 4.3.3 with survey 4.2-1, survival 3.5-8, splines, haven 2.5.4 and digest for the analysis; Python 3.13 with the
+packages in `environment/requirements-python.txt` (pandas 3.0.5, NumPy 2.5.3, matplotlib 3.11.2) for the figures.
+The NHANES III extraction script uses only the Python standard library. The session record
 of the last run is in `environment/sessionInfo.txt`. `code/00_setup.R` stops with a list of any missing R
 packages. Figures use the Arial font where it is installed.
 
@@ -94,8 +95,8 @@ replicates (seed 20261207) and are screened against the NCHS data presentation s
 survey-weighted Cox models with follow-up from the examination to death or the end of linkage on 31 December 2019, adjusted for
 age (natural spline), sex, race and ethnicity, eGFRcr, log UACR, diabetes, hypertension, cardiovascular
 disease, smoking and body mass index. The DXA analysis
-uses the five imputed DXA records, fits the survey model in each and pools with Rubin's rules and
-Barnard-Rubin degrees of freedom.
+uses the five imputed DXA records, fits the survey model in each and pools the estimates with Rubin's rules,
+with degrees of freedom that combine the between-imputation and survey design degrees of freedom.
 
 ## Where each result comes from
 
