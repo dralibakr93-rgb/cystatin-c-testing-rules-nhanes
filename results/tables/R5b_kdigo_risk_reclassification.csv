@@ -1,0 +1,217 @@
+"cohort","short","risk_cr","risk_crcys","n","pct_of_tested","pct_of_row"
+"NHANES 1999-2002","NICE","Low","Low",0,0,NA
+"NHANES 1999-2002","NICE","Low","Moderately increased",0,0,NA
+"NHANES 1999-2002","NICE","Low","High",0,0,NA
+"NHANES 1999-2002","NICE","Low","Very high",0,0,NA
+"NHANES 1999-2002","NICE","Moderately increased","Low",100,36.9585825903238,36.9585825903238
+"NHANES 1999-2002","NICE","Moderately increased","Moderately increased",162,54.59338030261,54.59338030261
+"NHANES 1999-2002","NICE","Moderately increased","High",25,8.44803710706627,8.44803710706627
+"NHANES 1999-2002","NICE","Moderately increased","Very high",0,0,0
+"NHANES 1999-2002","NICE","High","Low",0,0,NA
+"NHANES 1999-2002","NICE","High","Moderately increased",0,0,NA
+"NHANES 1999-2002","NICE","High","High",0,0,NA
+"NHANES 1999-2002","NICE","High","Very high",0,0,NA
+"NHANES 1999-2002","NICE","Very high","Low",0,0,NA
+"NHANES 1999-2002","NICE","Very high","Moderately increased",0,0,NA
+"NHANES 1999-2002","NICE","Very high","High",0,0,NA
+"NHANES 1999-2002","NICE","Very high","Very high",0,0,NA
+"NHANES 1999-2002","NICE","ANY","Up",25,8.44803710706627,NA
+"NHANES 1999-2002","NICE","ANY","Down",100,36.9585825903238,NA
+"NHANES 1999-2002","Shlipak","Low","Low",554,88.2341672508792,88.2341672508792
+"NHANES 1999-2002","Shlipak","Low","Moderately increased",79,11.4155871623523,11.4155871623523
+"NHANES 1999-2002","Shlipak","Low","High",4,0.350245586768499,0.350245586768499
+"NHANES 1999-2002","Shlipak","Low","Very high",0,0,0
+"NHANES 1999-2002","Shlipak","Moderately increased","Low",0,0,NA
+"NHANES 1999-2002","Shlipak","Moderately increased","Moderately increased",0,0,NA
+"NHANES 1999-2002","Shlipak","Moderately increased","High",0,0,NA
+"NHANES 1999-2002","Shlipak","Moderately increased","Very high",0,0,NA
+"NHANES 1999-2002","Shlipak","High","Low",0,0,NA
+"NHANES 1999-2002","Shlipak","High","Moderately increased",0,0,NA
+"NHANES 1999-2002","Shlipak","High","High",0,0,NA
+"NHANES 1999-2002","Shlipak","High","Very high",0,0,NA
+"NHANES 1999-2002","Shlipak","Very high","Low",0,0,NA
+"NHANES 1999-2002","Shlipak","Very high","Moderately increased",0,0,NA
+"NHANES 1999-2002","Shlipak","Very high","High",0,0,NA
+"NHANES 1999-2002","Shlipak","Very high","Very high",0,0,NA
+"NHANES 1999-2002","Shlipak","ANY","Up",83,11.7658327491208,NA
+"NHANES 1999-2002","Shlipak","ANY","Down",0,0,NA
+"NHANES 1999-2002","Lees","Low","Low",314,40.7429550389922,83.6533668349114
+"NHANES 1999-2002","Lees","Low","Moderately increased",65,7.54445227521087,15.4902567362308
+"NHANES 1999-2002","Lees","Low","High",4,0.417093867916421,0.856376428857762
+"NHANES 1999-2002","Lees","Low","Very high",0,0,0
+"NHANES 1999-2002","Lees","Moderately increased","Low",61,7.21744651021256,19.4133012354097
+"NHANES 1999-2002","Lees","Moderately increased","Moderately increased",215,24.3731058971513,65.55815081614
+"NHANES 1999-2002","Lees","Moderately increased","High",49,5.39333692966057,14.5068583925642
+"NHANES 1999-2002","Lees","Moderately increased","Very high",1,0.193952920159507,0.521689555886019
+"NHANES 1999-2002","Lees","High","Low",0,0,0
+"NHANES 1999-2002","Lees","High","Moderately increased",13,1.69184912803631,14.5635499228475
+"NHANES 1999-2002","Lees","High","High",68,6.60038802080406,56.8165794799416
+"NHANES 1999-2002","Lees","High","Very high",24,3.32477338086646,28.6198705972109
+"NHANES 1999-2002","Lees","Very high","Low",0,0,0
+"NHANES 1999-2002","Lees","Very high","Moderately increased",0,0,0
+"NHANES 1999-2002","Lees","Very high","High",2,0.14002339769886,5.59948893060391
+"NHANES 1999-2002","Lees","Very high","Very high",25,2.36062263329094,94.4005110693961
+"NHANES 1999-2002","Lees","ANY","Up",143,16.8736093738138,NA
+"NHANES 1999-2002","Lees","ANY","Down",76,9.04931903594773,NA
+"NHANES 1999-2002","Peralta","Low","Low",643,70.6720358892234,87.5588094536802
+"NHANES 1999-2002","Peralta","Low","Moderately increased",73,9.77559546767571,12.1114312058611
+"NHANES 1999-2002","Peralta","Low","High",3,0.266161270226377,0.329759340458658
+"NHANES 1999-2002","Peralta","Low","Very high",0,0,0
+"NHANES 1999-2002","Peralta","Moderately increased","Low",0,0,0
+"NHANES 1999-2002","Peralta","Moderately increased","Moderately increased",144,14.304304205086,85.5803596420379
+"NHANES 1999-2002","Peralta","Moderately increased","High",28,2.26204890156078,13.5334760606264
+"NHANES 1999-2002","Peralta","Moderately increased","Very high",1,0.148117672533711,0.886164297335735
+"NHANES 1999-2002","Peralta","High","Low",0,0,0
+"NHANES 1999-2002","Peralta","High","Moderately increased",0,0,0
+"NHANES 1999-2002","Peralta","High","High",22,1.28668151071518,50.0316211959712
+"NHANES 1999-2002","Peralta","High","Very high",13,1.28505508297887,49.9683788040288
+"NHANES 1999-2002","Peralta","Very high","Low",0,0,NA
+"NHANES 1999-2002","Peralta","Very high","Moderately increased",0,0,NA
+"NHANES 1999-2002","Peralta","Very high","High",0,0,NA
+"NHANES 1999-2002","Peralta","Very high","Very high",0,0,NA
+"NHANES 1999-2002","Peralta","ANY","Up",118,13.7369783949755,NA
+"NHANES 1999-2002","Peralta","ANY","Down",0,0,NA
+"NHANES 1999-2002","Union","Low","Low",554,67.762819893913,88.2341672508792
+"NHANES 1999-2002","Union","Low","Moderately increased",79,8.7670389030394,11.4155871623523
+"NHANES 1999-2002","Union","Low","High",4,0.268984559545386,0.350245586768499
+"NHANES 1999-2002","Union","Low","Very high",0,0,0
+"NHANES 1999-2002","Union","Moderately increased","Low",100,8.57481863999915,36.9585825903238
+"NHANES 1999-2002","Union","Moderately increased","Moderately increased",162,12.6662956809914,54.59338030261
+"NHANES 1999-2002","Union","Moderately increased","High",25,1.96004232251164,8.44803710706627
+"NHANES 1999-2002","Union","Moderately increased","Very high",0,0,0
+"NHANES 1999-2002","Union","High","Low",0,0,NA
+"NHANES 1999-2002","Union","High","Moderately increased",0,0,NA
+"NHANES 1999-2002","Union","High","High",0,0,NA
+"NHANES 1999-2002","Union","High","Very high",0,0,NA
+"NHANES 1999-2002","Union","Very high","Low",0,0,NA
+"NHANES 1999-2002","Union","Very high","Moderately increased",0,0,NA
+"NHANES 1999-2002","Union","Very high","High",0,0,NA
+"NHANES 1999-2002","Union","Very high","Very high",0,0,NA
+"NHANES 1999-2002","Union","ANY","Up",108,10.9960657850964,NA
+"NHANES 1999-2002","Union","ANY","Down",100,8.57481863999915,NA
+"NHANES 1999-2002","Everyone","Low","Low",2841,85.3323351039062,98.67449134123
+"NHANES 1999-2002","Everyone","Low","Moderately increased",90,1.0840971068009,1.25360135109183
+"NHANES 1999-2002","Everyone","Low","High",6,0.0621844449543953,0.0719073076781511
+"NHANES 1999-2002","Everyone","Low","Very high",0,0,0
+"NHANES 1999-2002","Everyone","Moderately increased","Low",100,0.944663118823404,9.73772732057856
+"NHANES 1999-2002","Everyone","Moderately increased","Moderately increased",550,8.28482261522347,85.4011783871603
+"NHANES 1999-2002","Everyone","Moderately increased","High",58,0.457146467068574,4.71233347971087
+"NHANES 1999-2002","Everyone","Moderately increased","Very high",2,0.0144313810107951,0.14876081255033
+"NHANES 1999-2002","Everyone","High","Low",0,0,0
+"NHANES 1999-2002","Everyone","High","Moderately increased",35,0.338662178583567,12.6621940316767
+"NHANES 1999-2002","Everyone","High","High",162,1.8692205275212,69.8880315081486
+"NHANES 1999-2002","Everyone","High","Very high",44,0.466710478428206,17.4497744601746
+"NHANES 1999-2002","Everyone","Very high","Low",0,0,0
+"NHANES 1999-2002","Everyone","Very high","Moderately increased",0,0,0
+"NHANES 1999-2002","Everyone","Very high","High",15,0.0800105048111549,6.98338559739294
+"NHANES 1999-2002","Everyone","Very high","Very high",137,1.06571607286808,93.016614402607
+"NHANES 1999-2002","Everyone","ANY","Up",200,2.08456987826287,NA
+"NHANES 1999-2002","Everyone","ANY","Down",150,1.36333580221813,NA
+"NHANES III 1988-1994","NICE","Low","Low",0,0,NA
+"NHANES III 1988-1994","NICE","Low","Moderately increased",0,0,NA
+"NHANES III 1988-1994","NICE","Low","High",0,0,NA
+"NHANES III 1988-1994","NICE","Low","Very high",0,0,NA
+"NHANES III 1988-1994","NICE","Moderately increased","Low",134,37.2805858744586,37.2805858744586
+"NHANES III 1988-1994","NICE","Moderately increased","Moderately increased",163,50.697480465388,50.697480465388
+"NHANES III 1988-1994","NICE","Moderately increased","High",38,12.0219336601533,12.0219336601533
+"NHANES III 1988-1994","NICE","Moderately increased","Very high",0,0,0
+"NHANES III 1988-1994","NICE","High","Low",0,0,NA
+"NHANES III 1988-1994","NICE","High","Moderately increased",0,0,NA
+"NHANES III 1988-1994","NICE","High","High",0,0,NA
+"NHANES III 1988-1994","NICE","High","Very high",0,0,NA
+"NHANES III 1988-1994","NICE","Very high","Low",0,0,NA
+"NHANES III 1988-1994","NICE","Very high","Moderately increased",0,0,NA
+"NHANES III 1988-1994","NICE","Very high","High",0,0,NA
+"NHANES III 1988-1994","NICE","Very high","Very high",0,0,NA
+"NHANES III 1988-1994","NICE","ANY","Up",38,12.0219336601533,NA
+"NHANES III 1988-1994","NICE","ANY","Down",134,37.2805858744586,NA
+"NHANES III 1988-1994","Shlipak","Low","Low",758,91.6080087382435,91.6080087382435
+"NHANES III 1988-1994","Shlipak","Low","Moderately increased",79,8.07898636002216,8.07898636002216
+"NHANES III 1988-1994","Shlipak","Low","High",1,0.313004901734339,0.313004901734339
+"NHANES III 1988-1994","Shlipak","Low","Very high",0,0,0
+"NHANES III 1988-1994","Shlipak","Moderately increased","Low",0,0,NA
+"NHANES III 1988-1994","Shlipak","Moderately increased","Moderately increased",0,0,NA
+"NHANES III 1988-1994","Shlipak","Moderately increased","High",0,0,NA
+"NHANES III 1988-1994","Shlipak","Moderately increased","Very high",0,0,NA
+"NHANES III 1988-1994","Shlipak","High","Low",0,0,NA
+"NHANES III 1988-1994","Shlipak","High","Moderately increased",0,0,NA
+"NHANES III 1988-1994","Shlipak","High","High",0,0,NA
+"NHANES III 1988-1994","Shlipak","High","Very high",0,0,NA
+"NHANES III 1988-1994","Shlipak","Very high","Low",0,0,NA
+"NHANES III 1988-1994","Shlipak","Very high","Moderately increased",0,0,NA
+"NHANES III 1988-1994","Shlipak","Very high","High",0,0,NA
+"NHANES III 1988-1994","Shlipak","Very high","Very high",0,0,NA
+"NHANES III 1988-1994","Shlipak","ANY","Up",80,8.39199126175649,NA
+"NHANES III 1988-1994","Shlipak","ANY","Down",0,0,NA
+"NHANES III 1988-1994","Lees","Low","Low",494,48.9174106642993,87.5553187875915
+"NHANES III 1988-1994","Lees","Low","Moderately increased",73,6.95287950387717,12.4446812124085
+"NHANES III 1988-1994","Lees","Low","High",0,0,0
+"NHANES III 1988-1994","Lees","Low","Very high",0,0,0
+"NHANES III 1988-1994","Lees","Moderately increased","Low",90,6.35444843768507,19.6327564179858
+"NHANES III 1988-1994","Lees","Moderately increased","Moderately increased",239,20.7232428985315,64.0267025545085
+"NHANES III 1988-1994","Lees","Moderately increased","High",55,4.60523700771226,14.2283783252235
+"NHANES III 1988-1994","Lees","Moderately increased","Very high",2,0.68363446771836,2.11216270228222
+"NHANES III 1988-1994","Lees","High","Low",0,0,0
+"NHANES III 1988-1994","Lees","High","Moderately increased",21,1.58391168027267,16.2122584296459
+"NHANES III 1988-1994","Lees","High","High",82,6.16405432389844,63.0926856074538
+"NHANES III 1988-1994","Lees","High","Very high",28,2.02187381886253,20.6950559629003
+"NHANES III 1988-1994","Lees","Very high","Low",0,0,0
+"NHANES III 1988-1994","Lees","Very high","Moderately increased",0,0,0
+"NHANES III 1988-1994","Lees","Very high","High",2,0.0906376463458613,4.54709873499617
+"NHANES III 1988-1994","Lees","Very high","Very high",28,1.90266955079679,95.4529012650038
+"NHANES III 1988-1994","Lees","ANY","Up",158,14.2636247981703,NA
+"NHANES III 1988-1994","Lees","ANY","Down",113,8.0289977643036,NA
+"NHANES III 1988-1994","Peralta","Low","Low",997,74.6054690507627,92.4632816620041
+"NHANES III 1988-1994","Peralta","Low","Moderately increased",83,6.08112103099542,7.53671833799586
+"NHANES III 1988-1994","Peralta","Low","High",0,0,0
+"NHANES III 1988-1994","Peralta","Low","Very high",0,0,0
+"NHANES III 1988-1994","Peralta","Moderately increased","Low",0,0,0
+"NHANES III 1988-1994","Peralta","Moderately increased","Moderately increased",220,14.9757567940237,86.9806656029369
+"NHANES III 1988-1994","Peralta","Moderately increased","High",25,1.63103695728401,9.47322276388515
+"NHANES III 1988-1994","Peralta","Moderately increased","Very high",3,0.610546091074493,3.54611163317793
+"NHANES III 1988-1994","Peralta","High","Low",0,0,0
+"NHANES III 1988-1994","Peralta","High","Moderately increased",0,0,0
+"NHANES III 1988-1994","Peralta","High","High",41,1.57445693792431,75.1147090002975
+"NHANES III 1988-1994","Peralta","High","Very high",13,0.521613137935366,24.8852909997025
+"NHANES III 1988-1994","Peralta","Very high","Low",0,0,NA
+"NHANES III 1988-1994","Peralta","Very high","Moderately increased",0,0,NA
+"NHANES III 1988-1994","Peralta","Very high","High",0,0,NA
+"NHANES III 1988-1994","Peralta","Very high","Very high",0,0,NA
+"NHANES III 1988-1994","Peralta","ANY","Up",124,8.84431721728929,NA
+"NHANES III 1988-1994","Peralta","ANY","Down",0,0,NA
+"NHANES III 1988-1994","Union","Low","Low",758,69.3288875897628,91.6080087382435
+"NHANES III 1988-1994","Union","Low","Moderately increased",79,6.11417216581606,8.07898636002216
+"NHANES III 1988-1994","Union","Low","High",1,0.236881927096463,0.313004901734339
+"NHANES III 1988-1994","Union","Low","Very high",0,0,0
+"NHANES III 1988-1994","Union","Moderately increased","Low",134,9.06666022570863,37.2805858744586
+"NHANES III 1988-1994","Union","Moderately increased","Moderately increased",163,12.3296568145966,50.697480465388
+"NHANES III 1988-1994","Union","Moderately increased","High",38,2.92374127701937,12.0219336601533
+"NHANES III 1988-1994","Union","Moderately increased","Very high",0,0,0
+"NHANES III 1988-1994","Union","High","Low",0,0,NA
+"NHANES III 1988-1994","Union","High","Moderately increased",0,0,NA
+"NHANES III 1988-1994","Union","High","High",0,0,NA
+"NHANES III 1988-1994","Union","High","Very high",0,0,NA
+"NHANES III 1988-1994","Union","Very high","Low",0,0,NA
+"NHANES III 1988-1994","Union","Very high","Moderately increased",0,0,NA
+"NHANES III 1988-1994","Union","Very high","High",0,0,NA
+"NHANES III 1988-1994","Union","Very high","Very high",0,0,NA
+"NHANES III 1988-1994","Union","ANY","Up",118,9.2747953699319,NA
+"NHANES III 1988-1994","Union","ANY","Down",134,9.06666022570863,NA
+"NHANES III 1988-1994","Everyone","Low","Low",4989,87.7190639047026,99.3835696441258
+"NHANES III 1988-1994","Everyone","Low","Moderately increased",89,0.525674240962145,0.595576151992925
+"NHANES III 1988-1994","Everyone","Low","High",1,0.018406576152271,0.0208542038812279
+"NHANES III 1988-1994","Everyone","Low","Very high",0,0,0
+"NHANES III 1988-1994","Everyone","Moderately increased","Low",134,0.704512049259515,7.83513722945441
+"NHANES III 1988-1994","Everyone","Moderately increased","Moderately increased",782,7.86583368417924,87.478825102262
+"NHANES III 1988-1994","Everyone","Moderately increased","High",67,0.37023609287974,4.11753155685379
+"NHANES III 1988-1994","Everyone","Moderately increased","Very high",4,0.0511183651097143,0.568506111429799
+"NHANES III 1988-1994","Everyone","High","Low",2,0.0109748684729763,0.557317913290419
+"NHANES III 1988-1994","Everyone","High","Moderately increased",57,0.241530236696846,12.2652155553279
+"NHANES III 1988-1994","Everyone","High","High",238,1.5164578923962,77.0076789771166
+"NHANES III 1988-1994","Everyone","High","Very high",40,0.200266451417666,10.1697875542651
+"NHANES III 1988-1994","Everyone","Very high","Low",0,0,0
+"NHANES III 1988-1994","Everyone","Very high","Moderately increased",1,0.0174157100135632,2.24450761333155
+"NHANES III 1988-1994","Everyone","Very high","High",19,0.0731639722402109,9.42925052075631
+"NHANES III 1988-1994","Everyone","Very high","Very high",152,0.685345955517302,88.3262418659122
+"NHANES III 1988-1994","Everyone","ANY","Up",201,1.16570172652154,NA
+"NHANES III 1988-1994","Everyone","ANY","Down",213,1.04759683668311,NA

@@ -1,0 +1,3 @@
+"cohort","n_eligible","n_eligible_missing_bmi","cut_points","share_eligible_tested","median_points","max_points"
+"NHANES 1999-2002",2478,91,17,0.215721434916692,15,32
+"NHANES III 1988-1994",3883,11,17,0.20632777246168,14,31

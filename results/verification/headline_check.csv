@@ -1,0 +1,99 @@
+"table","row","column","reported","regenerated","match"
+"flow.csv","survey=NHANES 1999-2002;step=Cystatin C measured in surplus serum, positive weight","n",5263,5263,TRUE
+"flow.csv","survey=NHANES 1999-2002;step=Aged 20 years or older","n",4276,4276,TRUE
+"flow.csv","survey=NHANES 1999-2002;step=Not pregnant","n",4158,4158,TRUE
+"flow.csv","survey=NHANES 1999-2002;step=Serum creatinine and urine albumin-creatinine ratio available","n",4058,4058,TRUE
+"flow.csv","survey=NHANES 1999-2002;step=eGFRcr 15 mL/min/1.73 m2 or higher","n",4040,4040,TRUE
+"flow.csv","survey=NHANES 1999-2002;step=Eligible for mortality linkage","n",4040,4040,TRUE
+"flow.csv","survey=NHANES 1999-2002;step=Linked with complete covariates (survival models)","n",3821,3821,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=Cystatin C measured in surplus serum, positive weight","n",7596,7596,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=Aged 20 years or older","n",6877,6877,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=Not pregnant","n",6806,6806,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=Serum creatinine and urine albumin-creatinine ratio available","n",6589,6589,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=eGFRcr 15 mL/min/1.73 m2 or higher","n",6575,6575,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=Eligible for mortality linkage","n",6571,6571,TRUE
+"flow.csv","survey=NHANES III 1988-1994;step=Linked with complete covariates (survival models)","n",6554,6554,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=NICE","n_adults",4040,4040,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=NICE","n_changes",196,196,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=NICE","found_pct",45.1787716870556,45.1787716870556,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=NICE","tpc",2.70573146996664,2.70573146996664,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Shlipak","n_adults",4040,4040,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Shlipak","n_changes",196,196,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Shlipak","found_pct",47.6087551368941,47.6087551368941,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Shlipak","tpc",8.49918591673612,8.49918591673612,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Lees","n_adults",4040,4040,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Lees","n_changes",196,196,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Lees","found_pct",51.5757999549812,51.5757999549812,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Lees","tpc",6.58805246723648,6.58805246723648,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Peralta","n_adults",4040,4040,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Peralta","n_changes",196,196,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Peralta","found_pct",44.6788680843426,44.6788680843426,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Peralta","tpc",9.95841689956053,9.95841689956053,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Union","n_adults",4040,4040,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Union","n_changes",196,196,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Union","found_pct",92.7875268239497,92.7875268239497,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Union","tpc",5.67832017444115,5.67832017444115,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Everyone","n_adults",4040,4040,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Everyone","n_changes",196,196,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Everyone","found_pct",100,100,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES 1999-2002;short=Everyone","tpc",47.8252731442787,47.8252731442787,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=NICE","n_adults",6575,6575,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=NICE","n_changes",226,226,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=NICE","found_pct",55.9328434484823,55.9328434484823,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=NICE","tpc",2.68236127878321,2.68236127878321,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Shlipak","n_adults",6575,6575,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Shlipak","n_changes",226,226,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Shlipak","found_pct",39.1800845590808,39.1800845590808,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Shlipak","tpc",11.9161229892736,11.9161229892736,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Lees","n_adults",6575,6575,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Lees","n_changes",226,226,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Lees","found_pct",65.751294488879,65.751294488879,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Lees","tpc",7.51465661920558,7.51465661920558,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Peralta","n_adults",6575,6575,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Peralta","n_changes",226,226,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Peralta","found_pct",39.053503388988,39.053503388988,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Peralta","tpc",16.4443364126945,16.4443364126945,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Union","n_adults",6575,6575,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Union","n_changes",226,226,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Union","found_pct",95.1129280075631,95.1129280075631,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Union","tpc",6.48604572204469,6.48604572204469,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Everyone","n_adults",6575,6575,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Everyone","n_changes",226,226,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Everyone","found_pct",100,100,TRUE
+"R1_rules_head_to_head.csv","cohort=NHANES III 1988-1994;short=Everyone","tpc",79.3923162950458,79.3923162950458,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=NICE;outcome=death","HR",1.74198238025368,1.74198238025368,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=NICE;outcome=death","lo",1.21340901756671,1.21340901756671,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=NICE;outcome=death","hi",2.50080769895669,2.50080769895669,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Shlipak;outcome=death","HR",1.93053472898734,1.93053472898734,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Shlipak;outcome=death","lo",1.09770216499729,1.09770216499729,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Shlipak;outcome=death","hi",3.3952418594669,3.3952418594669,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Lees;outcome=death","HR",1.52822307246695,1.52822307246695,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Lees;outcome=death","lo",1.19407138569146,1.19407138569146,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Lees;outcome=death","hi",1.95588453689302,1.95588453689302,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Peralta;outcome=death","HR",1.77844568057611,1.77844568057611,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Peralta;outcome=death","lo",1.19811262130143,1.19811262130143,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Peralta;outcome=death","hi",2.63987623744769,2.63987623744769,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Union;outcome=death","HR",1.6962515248699,1.6962515248699,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Union;outcome=death","lo",1.18194000162841,1.18194000162841,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES 1999-2002;short=Union;outcome=death","hi",2.43436150029554,2.43436150029554,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=NICE;outcome=death","HR",1.39914608652216,1.39914608652216,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=NICE;outcome=death","lo",1.04134889811218,1.04134889811218,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=NICE;outcome=death","hi",1.87987885230314,1.87987885230314,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Shlipak;outcome=death","HR",1.75566823017676,1.75566823017676,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Shlipak;outcome=death","lo",1.07508960232744,1.07508960232744,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Shlipak;outcome=death","hi",2.86708282526318,2.86708282526318,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Lees;outcome=death","HR",1.6367111271543,1.6367111271543,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Lees;outcome=death","lo",1.33162815956263,1.33162815956263,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Lees;outcome=death","hi",2.0116901963312,2.0116901963312,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Peralta;outcome=death","HR",1.80501380565283,1.80501380565283,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Peralta;outcome=death","lo",1.30656125330768,1.30656125330768,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Peralta;outcome=death","hi",2.49362579086834,2.49362579086834,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Union;outcome=death","HR",1.59553048260268,1.59553048260268,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Union;outcome=death","lo",1.23445335965785,1.23445335965785,TRUE
+"R2_within_rule_mortality.csv","cohort=NHANES III 1988-1994;short=Union;outcome=death","hi",2.0622225222182,2.0622225222182,TRUE
+"R4_dxa_adjusted_mortality.csv","model=Adjusted plus ALMI z and FMI z","HR",1.83940475057449,1.83940475057449,TRUE
+"R4_dxa_adjusted_mortality.csv","model=Adjusted plus ALMI z and FMI z","lo",1.06810254181608,1.06810254181608,TRUE
+"R4_dxa_adjusted_mortality.csv","model=Adjusted plus ALMI z and FMI z","hi",3.16768259972795,3.16768259972795,TRUE
+"R4_dxa_adjusted_mortality.csv","model=Adjusted, DXA sample","HR",1.90539211588796,1.90539211588796,TRUE
+"R4_dxa_adjusted_mortality.csv","model=Adjusted, DXA sample","lo",1.08580271743261,1.08580271743261,TRUE
+"R4_dxa_adjusted_mortality.csv","model=Adjusted, DXA sample","hi",3.34362684583475,3.34362684583475,TRUE

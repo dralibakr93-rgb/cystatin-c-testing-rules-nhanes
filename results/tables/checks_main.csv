@@ -1,0 +1,11 @@
+"check","pass"
+"replicate order ref",TRUE
+"NHANES 1999-2002 NICE found within 2 points of 45.7 (now 45.2)",TRUE
+"NHANES 1999-2002 Shlipak found within 2 points of 47.0 (now 47.6)",TRUE
+"NHANES 1999-2002 Lees found within 2 points of 51.0 (now 51.6)",TRUE
+"NHANES 1999-2002 Union found within 2 points of 92.7 (now 92.8)",TRUE
+"replicate order ext",TRUE
+"NHANES III 1988-1994 NICE found within 2 points of 55.9 (now 55.9)",TRUE
+"NHANES III 1988-1994 Shlipak found within 2 points of 39.2 (now 39.2)",TRUE
+"NHANES III 1988-1994 Lees found within 2 points of 65.8 (now 65.8)",TRUE
+"NHANES III 1988-1994 Union found within 2 points of 95.1 (now 95.1)",TRUE

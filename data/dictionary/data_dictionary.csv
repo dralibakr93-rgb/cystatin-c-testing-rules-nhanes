@@ -1,0 +1,50 @@
+variable,description
+SEQN,NHANES respondent sequence number (NHANES III and 1999-2002 numbers are separate series)
+survey,NHANES 1999-2002 (main survey) or NHANES III 1988-1994 (second survey)
+age,"Age at screening, years"
+female,TRUE if female
+race,"Race and ethnicity: Non-Hispanic White, Non-Hispanic Black, Mexican American, Other"
+pregnant,TRUE if pregnant at examination (excluded)
+psu,Masked variance pseudo-PSU (SDMVPSU; SDPPSU6 in NHANES III)
+strata,Masked variance pseudo-stratum (SDMVSTRA; SDPSTRA6 in NHANES III)
+wt,Cystatin C surplus-serum weight (WTSCY4YR for 1999-2002; WTCYPEX6 for NHANES III)
+scr,"Serum creatinine, mg/dL, calibrated (NHANES III 0.960 x Cr - 0.184; 1999-2000 1.013 x Cr + 0.147; 2001-2002 as released)"
+cys_raw,"Cystatin C as released, mg/L"
+cys,"Cystatin C, mg/L, calibrated (NHANES III 1.12 x (0.022 + 0.800 x raw); 1999-2002 1.12 x (raw - 0.12))"
+uacr,"Urine albumin-creatinine ratio, mg/g"
+bmi,"Body mass index, kg/m2"
+height_cm,"Standing height, cm"
+sbp,"Mean systolic blood pressure, mm Hg"
+dbp,"Mean diastolic blood pressure, mm Hg (readings of 0 set to missing)"
+hba1c,"Glycated hemoglobin, %"
+glu,"Plasma glucose, mg/dL"
+crp,"C-reactive protein, mg/dL"
+dm_self,Self-reported diagnosed diabetes
+dm_med,Taking insulin or oral diabetes medication
+htn_self,Self-reported diagnosed hypertension
+htn_med,Taking blood pressure medication
+chf,Self-reported heart failure
+chd,Self-reported coronary heart disease (not asked in NHANES III; FALSE)
+mi,Self-reported myocardial infarction
+stroke,Self-reported stroke
+smoker,Current smoker
+smk_known,Smoking status known
+fast_h,"Fasting time before blood draw, hours (NHANES III only)"
+eligstat,"Linked mortality eligibility (1 = eligible), NCHS public-use file"
+mortstat,"Vital status (1 = deceased), NCHS public-use file"
+ucod,"Underlying cause of death, NCHS UCOD_LEADING code (1 heart disease, 5 cerebrovascular disease, 9 kidney disease)"
+permth_exm,Months of follow-up from the examination
+egfrcr,"eGFRcr, CKD-EPI 2021 creatinine equation, mL/min/1.73 m2"
+egfrcys_cr,"eGFRcr-cys, CKD-EPI 2021 creatinine-cystatin C equation, mL/min/1.73 m2"
+egfrcys,"eGFRcys, CKD-EPI 2012 cystatin C equation, mL/min/1.73 m2"
+diabetes,"Diabetes: self-report, medication, or HbA1c 6.5% or higher"
+hypertension,"Hypertension: medication, or mean SBP 140 or higher, or mean DBP 90 or higher"
+cvd,"Cardiovascular disease: heart failure, coronary heart disease, myocardial infarction or stroke"
+ac,"Albuminuria category: 1 UACR <30, 2 UACR 30-299, 3 UACR 300 mg/g or higher"
+domain,TRUE if in the analytic sample (survey estimates use this as a domain of the full design)
+cc,TRUE if covariates for Cox models are complete
+linked,TRUE if in the analytic sample and eligible for mortality linkage
+time,"Follow-up time for Cox models, months (0 set to 0.5)"
+death,1 if died during follow-up
+death_cvd,1 if underlying cause was heart or cerebrovascular disease
+death_kid,1 if underlying cause was kidney disease
